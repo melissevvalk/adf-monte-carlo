@@ -3,7 +3,7 @@
 
 
 ![ADF rejection rates](adf_mc_plot.png)
-## Question: How reliable is the Augmented Dickey-Fuller (ADF) test when the sample is small and the process is stationary but very persistent (ρ close to 1)?
+**Question: How reliable is the Augmented Dickey-Fuller (ADF) test when the sample is small and the process is stationary but very persistent (ρ close to 1)?**
 
 ## Design
 - **Data:** simulated AR(1) series, no external data: `y_t = ρ · y_{t-1} + ε_t`, `ε_t ~ N(0, 1)`, 50 burn-in observations.
