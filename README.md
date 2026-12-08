@@ -1,5 +1,5 @@
 # adf-monte-carlo
-** ADF unit root test: size and power in small samples (Monte Carlo)
+** ADF unit root test: size and power in small samples (Monte Carlo) **
 
 
 ![ADF rejection rates](adf_mc_plot.png)
