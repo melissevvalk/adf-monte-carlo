@@ -1,5 +1,5 @@
 # adf-monte-carlo
-** ADF unit root test: size and power in small samples (Monte Carlo) **
+## ADF unit root test: size and power in small samples (Monte Carlo)
 
 
 ![ADF rejection rates](adf_mc_plot.png)
@@ -22,7 +22,7 @@ Rejection rate of H0 (unit root) at the 5% level:
 | 100 | 0.049        | 0.048    | 0.064    | 0.124    |
 | 250 | 0.050        | 0.054    | 0.187    | 0.530    |
 
-## Monte Carlo standard errors are at most about 0.007 (full table in `adf_mc_results.csv`).
+**Monte Carlo standard errors are at most about 0.007 (full table in `adf_mc_results.csv`).**
 
 ## Findings
 
